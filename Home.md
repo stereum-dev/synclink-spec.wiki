@@ -42,9 +42,9 @@ There are multiple ways you can run the SyncLink applications. While the recomme
 
 ## Basic Example
 
-This example will give you an quick overview what you can do with SyncLink. We will setup a SyncLink Server along with a SycnLink Client and a fresh Ethereum node all together with [Docker](https://docs.docker.com/get-docker/) on your preferred machine. Keep in mind that you would normally setup the SyncLink Server on the same host or network where your **existing** Ethereum node is running. In our example the SyncLink Server is installed on the same host as the SyncLink Client and we use by default an exsiting Ethereum node which is provided by RockLogic GmbH for demonstration purposes only (thus it could be down at any time).
+This example will give you an quick overview what you can do with SyncLink. We will setup a [SyncLink Server](https://github.com/stereum-dev/synclink-server) along with a [SyncLink Client](https://github.com/stereum-dev/synclink-client) and a fresh Ethereum node all together with [Docker](https://docs.docker.com/get-docker/) on your preferred machine. Keep in mind that you would normally setup the SyncLink Server on the same host or network where your **existing** Ethereum node is running. In our example the SyncLink Server is installed on the same host as the SyncLink Client and we use by default an exsiting Ethereum node which is provided for demonstration purposes only (thus it could be down at any time).
 
-The outcome of the example will be a fresh Ethereum node that is synced extremly fast, since it loads the initial state from the most recent slot provided by the SyncLink Client.
+The outcome of the example will be a fresh Ethereum node that is synced extremly fast, since it loads the initial state from the most recent slot provided by SyncLink.
 
 ### Tools used for this example
 
@@ -97,7 +97,7 @@ Begin the example by starting up all containers
 docker-compose -f synclink-example.yaml up -d
 ```
 
-The containers will now load and start up in the background. Therefore you need to follow the container logs in the next step.
+The containers will now load and start up in the background.
 
 #### 2. Read the container logs
 
@@ -122,7 +122,7 @@ Note, if chain data already exists the `synclink-teku-node` container will not r
 Not loading specified initial state as chain data already exists.
 ```
 
-In such case you need to [shutdown all containers](#5-shutdown-and-remove-all-containers) and [remove data created by the example](#6-remove-data-created-by-the-example)! Then [run the example](#run-the-example) again.
+In such case you need to [shutdown all containers](#5-shutdown-and-remove-all-containers), [remove data created by the example](#6-remove-data-created-by-the-example) and [run the example](#run-the-example) again.
 
 #### 3. Verify sync status of the beacon node
 
@@ -132,7 +132,7 @@ To verify the sync status of the new beacon node run the following command in yo
 curl http://127.0.0.1:5051/eth/v1/node/syncing
 ```
 
-The expected response is a JSON string, where `sync_distance` should be `0`, for example:
+The expected response is a JSON string, where `sync_distance` should be close to `0`, for example:
 ```
 {"data":{"head_slot":"4601374","sync_distance":"0","is_syncing":true,"is_optimistic":true}}
 ```

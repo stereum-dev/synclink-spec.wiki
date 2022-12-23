@@ -186,7 +186,7 @@ rd /S /Q ./synclink-example-data
 
 This was just a simple demonstration of SyncLink. The project is currently in alpha state and under heavy development thus many more features (that we are sure you'll absolutely enjoy) will follow soon!
 
-To summarize all the used example commands at once:
+To summarize all the used example commands (used with the [synclink-example.yaml](./synclink-example.yaml) file) at once:
 
 ```
 # Pull or refresh all docker images used by the example (optional)

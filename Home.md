@@ -4,7 +4,7 @@
 # Welcome to the SyncLink wiki!
 
 We hope to use this wiki to document important and minor information regarding the project.
-You can navigate the wiki by using the navigation bar on the right!
+You can navigate the wiki by using the navigation bar on the right (where you can open the **Pages** panel to navigate thru each section)!
 If you have the feeling we are missing something, please don't hesitate to reach out to us: synclink@synclink.io
 
 # Overview

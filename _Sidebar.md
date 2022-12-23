@@ -1,3 +1,3 @@
 * [Home](./)
-* [SyncLink Server](SyncLink-Server)
-* [SyncLink Client](SyncLink-Client)
+<!-- * [SyncLink Server](SyncLink-Server)
+* [SyncLink Client](SyncLink-Client) -->

@@ -1,3 +1,3 @@
 * [Home](./)
-<!-- * [SyncLink Server](SyncLink-Server)
-* [SyncLink Client](SyncLink-Client) -->
+* [SyncLink Server](https://github.com/stereum-dev/synclink-server)
+* [SyncLink Client](https://github.com/stereum-dev/synclink-client)

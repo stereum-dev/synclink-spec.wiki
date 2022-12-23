@@ -56,6 +56,8 @@ The outcome of the example will be a fresh Ethereum node that is synced extremly
 
 ### Prerequisites
 
+#### First steps
+
 1. If not already done, [install Docker](https://docs.docker.com/get-docker/)
 2. Download the [synclink-example.yaml](./synclink-example.yaml) file into a newly created and empty directory
 3. [Run the example](#run-the-example) with the [Docker commands](#generic-description-of-the-used-docker-commands-for-this-example) described below
